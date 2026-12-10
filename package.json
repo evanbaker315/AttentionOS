@@ -19,11 +19,11 @@
     "plugin:build": "tsx scripts/build-plugin.ts"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@types/node": "^24.19.2",
     "tsx": "^4.23.15",
-    "turbo": "^2.11.7",
+    "turbo": "^2.11.14",
     "typescript": "~5.9.3",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   }
 }
